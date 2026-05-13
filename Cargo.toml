@@ -1,0 +1,11 @@
+[package]
+name = "watcher"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.1", features = ["derive"] }
+dotenvy = "0.15.7"
+globset = "0.4.18"
+ignore = "0.4.25"
+inotify = "0.11.1"
